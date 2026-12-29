@@ -1,0 +1,19 @@
+# Changelog
+
+The version is in `main.py` and `pyproject.toml`, and a test checks that they
+match.
+
+## 1.0.0, 29 December 2026
+
+The first version. The automatic tests pass, but blind players have not tested
+it yet, and their reports are very welcome.
+
+- The handheld of 1979 with nine sections, a rookie and a pro game
+- Throw-ins, goal kicks and corner kicks
+- Two bells tell you when the way to the goal is clear
+- New games with two or three team-mates and aimed shots
+- You defend too, and keep the goal at penalties
+- One or two players
+- Speech through JAWS, NVDA, other screen readers or Windows
+- Practice, sound lessons and a sound quiz
+- Open source under the MIT License
