@@ -1,4 +1,4 @@
-Welcome to LED Soccer Advanced. Build your attack, hear your teammates, pass
+Welcome to LED Soccer Advanced. Build your attack, find your teammates, pass
 through the defense, and put the ball in the net!
 
 Kickoff!
