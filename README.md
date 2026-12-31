@@ -42,10 +42,10 @@ You have one team-mate, and five defenders are against you. The goal is in
 section 1, where a goalkeeper waits in the middle row. Two short beeps tell
 you that you are there.
 
-P starts the game with a pass. One press of an arrow is one step. Press two
+T starts the game with a pass. One press of an arrow is one step. Press two
 arrows together for a diagonal step, or use Home, End, Page Up and Page Down.
 
-P passes to your team-mate, straight or diagonally. Then the arrows move the
+T passes to your team-mate, straight or diagonally. Then the arrows move the
 one who gets the ball. While a low ball rolls, nobody else moves.
 
 Space shoots, in section 1. The ball must cross the goal line in the middle
@@ -60,7 +60,7 @@ In the rookie game a defender who touches the ball only sends it back to you,
 or now and then takes it. In the pro game he kicks it away, and it lies free.
 Pro kicks have a length by chance, and you can shoot from anywhere.
 
-H changes between a low and a high kick. A high one flies over everybody
+V changes between a low and a high kick. A high one flies over everybody
 between its first and last light, but may go over the goal. In the pro game
 Tab lets the arrows move your team-mate instead of you.
 
@@ -77,14 +77,14 @@ get there.
 |---|---|
 | Arrows | One step; two together for a diagonal |
 | Home, End, Page Up and Page Down | One diagonal step |
-| P | Pass |
+| T | Pass |
 | Space or Enter | Shoot, or start with a pass |
-| H | A high or a low kick |
+| V | A high or a low kick |
 | Tab | Move your team-mate, or yourself again (pro) |
 | S | Score |
-| T | Time |
+| C | Time |
 | D | Where the defenders and the goalkeeper are |
-| L | Where you are, and the section |
+| W | Where you are, and the section |
 | B | Where your team-mate is |
 
 These keys work in every game:
@@ -92,7 +92,7 @@ These keys work in every game:
 | Key | What it does |
 |---|---|
 | R | What happened last |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -141,7 +141,7 @@ Visitor to the left.
 Your team-mates run ahead to free places. A bell tells where the first one is,
 and two short notes the second one. The height is the row, and the side is
 left or right of you. When a high note rings with it, the pass is open. Tab
-changes the team-mate, and P passes. Then you are the one who has the ball.
+changes the team-mate, and T passes. Then you are the one who has the ball.
 
 To shoot, hold Space. Notes rise: the shot gets harder. Let go at a note with
 a bell in it. Too soon is too weak, and the last two lights go over the goal.
@@ -171,7 +171,7 @@ practice has passes in triangles, shots, and goalkeeping.
 The option Offside adds a rule: you may not pass to a team-mate in the other
 half who is nearer the goal than you and all the defenders.
 
-Two players: the one with the ball has the arrows, Space and P. The other one
+Two players: the one with the ball has the arrows, Space and T. The other one
 defends with W, A, S and D, reaches with F, and takes another defender with Q.
 
 | Key | What it does |
@@ -179,14 +179,13 @@ defends with W, A, S and D, reaches with F, and takes another defender with Q.
 | Arrows | Run. Hold them, and two together for a diagonal. |
 | Space or Enter | Start. Hold it for a shot, and let go. On defense: reach for the ball. |
 | Up and Down Arrow, while you hold Space | Aim |
-| P | Pass |
+| T | Pass |
 | Tab | The other team-mate. On defense: another defender. |
 | W, A, S and D | Run on defense, for two players |
 | F and Q | Reach for the ball, and another defender, for two players |
-| S | Score |
-| T | Score and time |
+| S, or V for two players | Score and time |
 | D | Where the defenders are |
-| L | Where you and the ball are |
+| W, or L for two players | Where you and the ball are |
 | B | Where your team-mates are, and who is open |
 | G | The goal, the goalkeeper and your aim |
 
@@ -236,7 +235,6 @@ Circle, X is Square and Y is Triangle.
 | Right bumper | Where you and the ball are. |
 | Left trigger | The goal, the goalkeeper and your aim. |
 | Right trigger | Score and time. |
-| Right stick, up and down | Choose one of these, and press the stick to do it: Score. |
 | Second controller | With two people and two controllers, each has one side. The side that defends runs with the left stick or the directional pad. A reaches for the ball, and X changes the defender. |
 
 ### In every game

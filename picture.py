@@ -56,9 +56,9 @@ class Board(Device):
                       ink)
             self.segments_at(surface, (x, 206), str(score), 17)
         for x, y, w, label, key, lit in (
-                (256, 540, 130, "LOW/HIGH  H", pygame.K_h, game.high),
+                (256, 540, 130, "LOW/HIGH  V", pygame.K_v, game.high),
                 (396, 540, 130, "MATE  TAB", pygame.K_TAB, game.with_mate),
-                (256, 606, 130, "PASS  P", pygame.K_p, False),
+                (256, 606, 130, "PASS  T", pygame.K_t, False),
                 (396, 606, 130, "SHOOT", pygame.K_SPACE, False),
                 (650, 580, 90, "<", pygame.K_LEFT, False),
                 (748, 540, 90, "UP", pygame.K_UP, False),
@@ -120,7 +120,7 @@ class Board(Device):
             if game.kind == "match":
                 self.segments_at(surface, (600, 168),
                                  f"{int(game.clock + 0.999):3d}", 20)
-        for i, (key, name) in enumerate(((pygame.K_p, "P  PASS"),
+        for i, (key, name) in enumerate(((pygame.K_t, "T  PASS"),
                                          (pygame.K_TAB, "TAB"))):
             self.key(surface, (450 + i * 155, 664, 145, 30), name, key,
                      size=17)

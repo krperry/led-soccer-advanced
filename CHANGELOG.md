@@ -3,6 +3,20 @@
 The version is in `main.py` and `pyproject.toml`, and a test checks that they
 match.
 
+## 1.2.0, 31 December 2026
+
+- Grave, the key above Tab, says the last message again. Backspace still does
+  it too.
+- Some keys moved, so that your left hand reaches them while your right hand
+  is on the arrow keys.
+- T passes. P still works.
+- W tells where you are, in place of L. L still works.
+- In the original game, V changes between a high and a low kick, in place of
+  H, which still works. C tells the time, where T did that before.
+- In the newer games, S tells the time together with the score. In a game for
+  two, V tells it, and L tells where you are, as W and S move a defender
+  there.
+
 ## 1.1.0, 31 December 2026
 
 - **Game controllers are now off until you turn them on.** If you play with a

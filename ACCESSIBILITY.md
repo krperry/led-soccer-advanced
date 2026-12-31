@@ -8,12 +8,12 @@ other, and playing by ear is not an easier game.
 
 1. Choose Play. The computer kicks off first. Wait for your turn: the game
    tells it.
-2. You are Home and attack to the left. Press P or Space for the first pass,
+2. You are Home and attack to the left. Press T or Space for the first pass,
    or an arrow after you won the ball.
 3. The five buzzes are the defenders, from left to right. A higher one is
    above you. When they stand in a wall, go diagonally: Home, End, Page Up and
    Page Down are diagonal steps.
-4. The bell is your team-mate. When a high note rings with it, P gets the ball
+4. The bell is your team-mate. When a high note rings with it, T gets the ball
    there.
 5. Two short beeps: the goal is in this section. The wobble is the goalkeeper.
    A step with a high note is a place to shoot from.
@@ -64,8 +64,8 @@ Monarch or any other device.
 
 The game speaks through JAWS, NVDA or another running screen reader, or else
 Windows speech. Settings, then Announcements, has full, short and off. Off
-keeps what you must act on. Backspace says the last message again, and R tells
-what happened before it.
+keeps what you must act on. Backspace or Grave, the key above Tab, says the
+last message again, and R tells what happened before it.
 
 ## If something is wrong
 
