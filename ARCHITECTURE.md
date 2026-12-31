@@ -20,6 +20,8 @@ everything else.
 | `panel.py`, `device.py`, `picture.py` | lights, keys and cases, and this game's pictures |
 | `gamemenu.py` | the main menu: games and options by type |
 | `shell.py` | menus, speech, settings, sound channels, main loop |
+| `together.py` | what the game shares with the pack: settings, reports, updates |
+| `crashlog.py`, `speech.py`, `dialog.py`, `updates.py` | the log, safe speech, questions with buttons, new versions |
 
 `engine.py`, `waves.py`, `panel.py`, `gamemenu.py`, `shell.py`, `players.py`,
 `device.py`, `fields.py`, `team.py`, `teamplay.py`, `fieldsounds.py` and
